@@ -1,15 +1,17 @@
 {
-  "name": "angular-app-19",
+  "name": "angular-19-app",
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "ng build",
     "ng": "ng",
-    "serve:ssr:angular-app-19": "node dist/angular-app-19/server/server.mjs",
-    "start": "ng serve",
-    "start:editor": "intlayer-editor start --with 'ng serve'",
-    "test": "ng test",
-    "watch": "ng build --watch --configuration development"
+    "dev": "ng serve",
+    "build": "ng build && node scripts/writeSeoFiles.ts",
+    "preview": "node scripts/serve.ts",
+    "start": "intlayer live 3009:4009 --with 'node scripts/serve.ts --port 4009'",
+    "start:editor": "intlayer-editor start -e development --with 'ng serve'",
+    "watch": "ng build --watch --configuration development",
+    "db:push": "bun db/push.ts",
+    "db:seed": "bun db/seed.ts"
   },
   "dependencies": {
     "@angular/common": "19.2.25",
@@ -17,32 +19,30 @@
     "@angular/core": "19.2.25",
     "@angular/forms": "19.2.25",
     "@angular/platform-browser": "19.2.25",
-    "@angular/platform-browser-dynamic": "19.2.25",
     "@angular/platform-server": "19.2.25",
     "@angular/router": "19.2.25",
     "@angular/ssr": "19.2.27",
+    "@intlayer/analytics": "^10.0.0-canary.0",
+    "@intlayer/core": "^10.0.0-canary.0",
+    "@intlayer/db": "^10.0.0-canary.0",
+    "@intlayer/ngx-translate": "^10.0.0-canary.0",
     "angular-intlayer": "^10.0.0-canary.0",
-    "express": "5.3.0",
     "intlayer": "^10.0.0-canary.0",
-    "rxjs": "7.8.2",
+    "rxjs": "~7.8.2",
+    "shiki": "4.8.2",
     "tslib": "2.9.1",
-    "zone.js": "~0.15.0"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@angular-builders/custom-webpack": "19.0.1",
-    "@angular-devkit/build-angular": "19.2.27",
+    "@angular/build": "19.2.27",
     "@angular/cli": "19.2.27",
     "@angular/compiler-cli": "19.2.25",
-    "@types/express": "5.0.6",
-    "@types/jasmine": "5.1.0",
+    "@intlayer/ai": "^10.0.0-canary.0",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "^26",
     "intlayer-editor": "^10.0.0-canary.0",
-    "jasmine-core": "5.6.0",
-    "karma": "6.4.4",
-    "karma-chrome-launcher": "3.2.0",
-    "karma-coverage": "2.2.1",
-    "karma-jasmine": "5.1.0",
-    "karma-jasmine-html-reporter": "2.3.0",
-    "typescript": "~5.7.3"
+    "postcss": "8.5.35",
+    "tailwindcss": "4.3.5",
+    "typescript": "~5.8.3"
   }
 }

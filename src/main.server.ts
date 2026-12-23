@@ -1,7 +1,12 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { AppComponent } from './app/app.component';
-import { config } from './app/app.config.server';
+import {
+  type BootstrapContext,
+  bootstrapApplication,
+} from '@angular/platform-browser';
+import { App } from './app/app';
+import { serverConfig } from './app/app.config.server';
 
-const bootstrap = () => bootstrapApplication(AppComponent, config);
+/** Renders one route at build time (`outputMode: 'static'`). */
+const bootstrap = (context: BootstrapContext) =>
+  bootstrapApplication(App, serverConfig, context);
 
 export default bootstrap;
