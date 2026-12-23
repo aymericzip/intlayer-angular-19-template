@@ -7,6 +7,7 @@
     "ng": "ng",
     "serve:ssr:angular-app-19": "node dist/angular-app-19/server/server.mjs",
     "start": "ng serve",
+    "start:editor": "intlayer-editor start --with 'ng serve'",
     "test": "ng test",
     "watch": "ng build --watch --configuration development"
   },
@@ -20,28 +21,28 @@
     "@angular/platform-server": "19.2.25",
     "@angular/router": "19.2.25",
     "@angular/ssr": "19.2.27",
-    "angular-intlayer": "latest",
-    "express": "5.2.1",
-    "intlayer": "latest",
-    "rxjs": "~7.8.2",
-    "tslib": "2.3.1",
-    "zone.js": "~0.15.1"
+    "angular-intlayer": "canary",
+    "express": "5.3.0",
+    "intlayer": "canary",
+    "rxjs": "7.8.2",
+    "tslib": "2.9.1",
+    "zone.js": "~0.15.0"
   },
   "devDependencies": {
     "@angular-builders/custom-webpack": "19.0.1",
-    "@angular/build": "19.2.27",
+    "@angular-devkit/build-angular": "19.2.27",
     "@angular/cli": "19.2.27",
     "@angular/compiler-cli": "19.2.25",
     "@types/express": "5.0.6",
-    "@types/jasmine": "~5.1.15",
-    "@types/node": "26.1.0",
-    "intlayer-editor": "latest",
-    "jasmine-core": "~5.13.0",
-    "karma": "~6.4.4",
-    "karma-chrome-launcher": "~3.2.0",
-    "karma-coverage": "~2.2.1",
-    "karma-jasmine": "~5.1.0",
-    "karma-jasmine-html-reporter": "~2.2.0",
-    "typescript": "~5.8.3"
+    "@types/jasmine": "5.1.0",
+    "@types/node": "^26",
+    "intlayer-editor": "canary",
+    "jasmine-core": "5.6.0",
+    "karma": "6.4.4",
+    "karma-chrome-launcher": "3.2.0",
+    "karma-coverage": "2.2.1",
+    "karma-jasmine": "5.1.0",
+    "karma-jasmine-html-reporter": "2.3.0",
+    "typescript": "~5.7.3"
   }
 }

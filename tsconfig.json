@@ -24,8 +24,5 @@
     "strictInputAccessModifiers": true,
     "strictTemplates": true
   },
-    "include": [
-    "src",
-    ".intlayer/**/*.ts"
-  ]
+  "include": ["src", ".intlayer/**/*.ts"]
 }
