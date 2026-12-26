@@ -1,4 +1,4 @@
-import { type Dictionary, insert, t } from 'intlayer';
+import { type Dictionary, html, insert, t } from 'intlayer';
 
 /**
  * Texts of the page shell: header, hero, card chrome and the title and
@@ -120,7 +120,8 @@ const showcaseContent = {
         'he-IL': 'דוגמה של Angular',
         de: 'Angular-Beispiel',
       }),
-      title: insert(t({
+      // The inserted framework name is HTML
+      title: insert(html(t({
         en: 'Every Intlayer feature, running in {{framework}}',
         fr: 'Toutes les fonctionnalités d’Intlayer, dans une app {{framework}}',
         es: 'Todas las funciones de Intlayer, en una app {{framework}}',
@@ -140,7 +141,7 @@ const showcaseContent = {
         uk: 'Усі можливості Intlayer у застосунку на {{framework}}',
         'he-IL': 'כל היכולות של Intlayer, רצות ב-{{framework}}',
         de: 'Alle Intlayer-Funktionen, in {{framework}}',
-      })),
+      }))),
       description: t({
         en: 'One section per feature: a live demo, its code and its docs.',
         fr: 'Une section par fonctionnalité : la démo, son code et sa documentation.',
